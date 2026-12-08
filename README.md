@@ -4,8 +4,6 @@
 
 **Automation & Engineering student** · Faculty of Technical Sciences, University of Novi Sad
 
-<a href="https://www.linkedin.com/in/luka-tomasevi%C4%87-a2b103351"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="24"/></a>
-
 I build applications as practical solutions and I'm moving deeper into AI: training neural networks, working with LLMs and building tools and agents around them. I'm most interested in where AI meets industry, in systems where software, machines and data have to work together reliably.
 
 ---
