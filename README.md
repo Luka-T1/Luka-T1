@@ -29,7 +29,7 @@ I build software applications and train AI systems: neural networks, fine-tuned 
 
 <div align="center">
 
-<a href="https://github.com/Luka-T1/Vortis"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?description_lines_count=3&username=Luka-T1&repo=Vortis&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" width="400"/></a> <a href="https://github.com/Luka-T1/Neural"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?description_lines_count=3&username=Luka-T1&repo=Neural&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" width="400"/></a>
+<a href="https://github.com/Luka-T1/Neural"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?description_lines_count=3&username=Luka-T1&repo=Neural&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" width="400"/></a>
 <a href="https://github.com/Luka-T1/Build11"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?description_lines_count=3&username=Luka-T1&repo=Build11&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" width="400"/></a>
 
 </div>
